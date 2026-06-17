@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix - Get Started</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      }
+
+      body {
+        background-color: #000000;
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      /* Header Navigation */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 50px;
+        border-bottom: 1px solid #333;
+        background-color: #000000;
+      }
+
+      .logo {
+        color: #e50914;
+        font-size: 2rem;
+        font-weight: bold;
+        text-decoration: none;
+        letter-spacing: -1px;
+      }
+
+      .sign-in-btn {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1.1rem;
+      }
+
+      .sign-in-btn:hover {
+        text-decoration: underline;
+      }
+
+      /* Main Registration Container */
+      main {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 20px;
+      }
+
+      .reg-container {
+        max-width: 440px;
+        width: 100%;
+        text-align: left;
+      }
+
+      .step-indicator {
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: #cccccc;
+        margin-bottom: 10px;
+      }
+
+      h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+        line-height: 1.2;
+      }
+
+      p {
+        font-size: 1.1rem;
+        color: #ffffff;
+        margin-bottom: 25px;
+        line-height: 1.5;
+      }
+
+      /* Form Styling */
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .input-wrapper {
+        position: relative;
+        width: 100%;
+      }
+
+      input[type="email"],
+      input[type="password"] {
+        width: 100%;
+        padding: 20px 15px 10px 15px;
+        background: #161616;
+        border: 1px solid #8c8c8c;
+        border-radius: 4px;
+        color: white;
+        font-size: 1rem;
+        outline: none;
+        transition: border-color 0.2s ease;
+      }
+
+      input:focus {
+        border-color: #ffffff;
+        box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
+      }
+
+      /* Floating Label Effect */
+      label {
+        position: absolute;
+        left: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #8c8c8c;
+        transition: all 0.2s ease;
+        pointer-events: none;
+        font-size: 1rem;
+      }
+
+      /* Shifting labels up when focused or populated */
+      input:focus ~ label,
+      input:not(:placeholder-shown) ~ label {
+        top: 15px;
+        font-size: 0.75rem;
+      }
+
+      /* Next Button */
+      .submit-btn {
+        width: 100%;
+        padding: 16px;
+        background-color: #e50914;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        font-size: 1.25rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.2s ease;
+        margin-top: 10px;
+      }
+
+      .submit-btn:hover {
+        background-color: #c11119;
+      }
+
+      /* Footer Style */
+      footer {
+        background-color: #000000;
+        padding: 30px 50px;
+        border-top: 1px solid #333;
+        color: #737373;
+        font-size: 0.85rem;
+      }
+
+      .footer-wrapper {
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      .footer-text {
+        margin-bottom: 20px;
+      }
+
+      .footer-text a {
+        color: #737373;
+        text-decoration: none;
+      }
+
+      .footer-text a:hover {
+        text-decoration: underline;
+      }
+
+      .footer-links {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+      }
+
+      .footer-links a {
+        color: #737373;
+        text-decoration: none;
+      }
+
+      .footer-links a:hover {
+        text-decoration: underline;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 740px) {
+        header {
+          padding: 20px;
+        }
+        footer {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">NETFLIX</a>
+      <a href="#" class="sign-in-btn">Sign In</a>
+    </header>
+
+    <main>
+      <div class="reg-container">
+        <div class="step-indicator">Step <b>1</b> of <b>3</b></div>
+        <h1>Create a password to start your membership</h1>
+        <p>
+          Just a few more steps and you're done!<br />We hate paperwork, too.
+        </p>
+
+        <form action="#" method="POST">
+          <div class="form-group">
+            <div class="input-wrapper">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder=" "
+                required
+              />
+              <label for="email">Email address</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="input-wrapper">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder=" "
+                required
+              />
+              <label for="password">Add a password</label>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn">Next</button>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-wrapper">
+        <p class="footer-text">
+          Questions? Call <a href="tel:000-800-919-1694">000-800-919-1694</a>
+        </p>
+        <div class="footer-links">
+          <a href="#">FAQ</a>
+          <a href="#">Help Centre</a>
+          <a href="#">Netflix Shop</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy</a>
+          <a href="#">Cookie Preferences</a>
+          <a href="#">Corporate Information</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
